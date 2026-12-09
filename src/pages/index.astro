@@ -4,12 +4,13 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { Image } from 'astro:assets';
 import profile from '../assets/other/IMG_8317.jpg';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={"Welcome!"} description={"Welcome!"} />
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 	</head>
 	<body>
 		<Header />
@@ -19,10 +20,10 @@ import profile from '../assets/other/IMG_8317.jpg';
 				
 			</div>
 			<p>
-				Welcome to my dev portfolio! My name is Marek Procházka and I'm glad you found this page. You'll find more <a href="./about">about me</a> when you click on one of the links in the NavBar.
+				Welcome to my dev portfolio! My name is Marek Procházka and I'm glad you found this page. I'm an IT student at TUL and an AI Projects Trainee. You'll find more <a href="./about">about me</a> when you click on one of the links in the NavBar.
 			</p>
 
-			<Image src={profile} alt="It's me." width={800} quality="max" class={"profile"}/>		</main>
+			<Image src={profile} alt="Me sitting on the steps in front of a church" width={800} densities={[1, 2]} quality="max" class={"profile"}/>		</main>
 		<Footer />
 	</body>
 </html>

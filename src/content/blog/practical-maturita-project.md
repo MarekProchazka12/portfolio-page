@@ -1,15 +1,14 @@
 ---
 title: '[IT] HUD using MCU'
-description: 'Lorem ipsum dolor sit amet'
+description: 'My secondary school graduation project: a head-up display for older cars built around an Arduino, with my own PCBs and 3D-printed cases.'
 pubDate: 'April 25 2026'
-heroImage: '../../assets/projects/pmp/img161.jpg'
+heroImage: '../../assets/projects/pmp/pcb-board.jpg'
 ---
 
-For my practical graduation project I was making a Head-Up Display using a Microcontroller Unit. Here's a summary that I wrote on March 15th, 2024:
->This work deals with the creation of a HUD for a car using an MCU, where thanks 
->to the OBD II port it will display data about driving and the state of the car. 
->The work brings cheaper and more extensive car equipment that most of the 
->older cars do not have. It also promotes safety on the roads. 
+For my graduation project at secondary school (2023/2024) I built a head-up display for older cars that don't have one. The idea: a cheap Bluetooth OBD-II adapter plugs into the car, a microcontroller asks it for things like speed or RPM, and the value shows up on a small display that reflects onto a clear plate on the dashboard.
 
-In this project I had to learn how to combine my programming, modeling, and electrical skills into one product. It was a rather stressful process, but thankfully in the end I managed to score a B. Soon I will add the documentation and code to my GitHub page.
-![Final Product](../../assets/projects/pmp/img189.jpg)
+I did the whole thing myself: the Arduino code (Wiring, C/C++), the circuits, the PCBs (designed in ExpressPCB and etched at home) and 3D-printed cases modelled in TinkerCAD. It's split into three boxes: the "brain" with the Arduino and a Bluetooth module, the display with three seven-segment digits, and a small controller with two buttons to switch between values.
+
+It was the first time I had to put programming, electronics and 3D modelling together into one product. It was a pretty stressful process, but I learned a lot and in the end it got a B.
+
+![The display on the dashboard](../../assets/projects/pmp/img189.jpg)

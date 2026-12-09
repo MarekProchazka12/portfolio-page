@@ -1,6 +1,6 @@
 ---
 title: '[VE] Márovo cestopis'
-description: 'Lorem ipsum dolor sit amet'
+description: 'Instagram page where I edit my travels and experiences into short-form videos.'
 pubDate: 'Apr 25 2026'
 heroImage: '../../assets/projects/mc/mc.jpg'
 ---
