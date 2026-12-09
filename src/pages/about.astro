@@ -1,31 +1,41 @@
 ---
-import AboutHeroImage from '../assets/blog-placeholder-about.jpg';
 import Layout from '../layouts/Page.astro';
 import { Image } from 'astro:assets';
 import pic1 from '../assets/other/IMG_5268.jpg';
 import pic2 from '../assets/other/oprava.jpg';
-import BaseHead from '../components/BaseHead.astro';
 
 ---
 
 
-<head>
-		<BaseHead title={"About me!"} description={"Learn more about me"} />
-	</head>
 <Layout
 	title="About Me"
-	description="Lorem ipsum dolor sit amet"
+	description="About Marek Procházka – IT student at TUL and AI Projects Trainee."
 >
 	<p>
-		My name is Marek Procházka and I'm a student at the Technical University of Liberec. I am currently in my 4th semester studying  Information Technologies - Intelligent Systems.
+		My name is Marek Procházka and I'm a student at the Technical University of Liberec. I am currently in my 5th semester studying  Information Technologies - Intelligent Systems.
 		I also work as an IT Trainee / AI Projects Trainee at ONLINE HOLDING s. r. o. that provides accommodation booking websites across Central and Eastern Europe. 
 	</p>
-	<Image src={pic1} alt="It's me." width={800} quality="max" class={"pic"}/>		</main>
+	<Image src={pic1} alt="Me on a lookout above a mountain valley" width={800} densities={[1, 2]} quality="max" class={"pic"}/>
+
+	<h2>Skills</h2>
+	<ul>
+		<li><strong>Languages:</strong> Python, SQL, Java, C, C++, C#, JavaScript, TypeScript, HTML/CSS</li>
+		<li><strong>ML / AI:</strong> PyTorch, pandas, NumPy, scikit-learn</li>
+		<li><strong>Backend:</strong> FastAPI, REST, Node.js</li>
+		<li><strong>Tools:</strong> databases, Git, CI/CD, Docker, Linux</li>
+	</ul>
+
+	<h2>Certificates</h2>
+	<ul>
+		<li>Cisco Networking Academy – CCNAv7: Introduction to Networks</li>
+		<li>Erasmus+ certificate</li>
+	</ul>
+
 	<p>
 		I have a lot of hobbies and sports interests. My absolute favourites include things like playing the guitar, football, traveling, and obviously spending time with my friends, family, and girlfriend.
 		Recently I picked up running and bouldering and I must say both of them have been a blast!
 	</p>
-	<Image src={pic2} alt="It's me." width={800} quality="max" class={"pic"}/>		</main>
+	<Image src={pic2} alt="Selfie in Karlovy Vary" width={800} densities={[1, 2]} quality="max" class={"pic"}/>
 	
 
 </Layout>
@@ -35,5 +45,13 @@ import BaseHead from '../components/BaseHead.astro';
     display: block; 
     margin: 0 auto;
 	width: 60%;
+  }
+  @media (max-width: 720px) {
+    h2 {
+      font-size: 1.8em;
+    }
+    .pic {
+      width: 100%;
+    }
   }
 </style>

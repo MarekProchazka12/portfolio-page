@@ -1,7 +1,6 @@
 ---
 import Layout from '../layouts/Page.astro';
 import TimelineItem from '../components/TimelineItem.astro';
-import BaseHead from '../components/BaseHead.astro';
 
 
 const experiences = [
@@ -13,13 +12,13 @@ const experiences = [
   {
     title: "Entry-CZ",
     date: "5/2023",
-    role: "Intern",
-    description: "2-week-long mandatory internship in the development department in a company focused on smart systems in cars. Made a little project here that taught me how cars communicate with their systems. I also got inspired here to make my practical graduation project."  },
+    role: "Microcontroller Programmer (Intern)",
+    description: "2-week-long mandatory internship in the development department in a company focused on smart systems in cars. Made a little project here - I programmed a microcontroller in Wiring (C/C++) to read car data and control a servo - which taught me how cars communicate with their systems. I also got inspired here to make my practical graduation project."  },
   {
     title: "Nextraining",
     date: "6/2024 - 9/2024",
-    role: "Intern",
-    description: "ERASMUS internship in Valencia, Spain. Nextraining is a company that provides IT-focused certifications. My job was coming up with autonomous solutions for the company in MS Power Automate. For example autonomous certificate correction or automatically sending certificate reminders to students."  },
+    role: "Process Automation Intern (Erasmus+)",
+    description: "ERASMUS internship in Valencia, Spain. Nextraining is a company that provides IT-focused certifications. I built automations in MS Power Automate: filling documents from templates and sending them by e-mail, automated check-ups of spreadsheet data with reports e-mailed to my boss, and data collection via Microsoft Forms. I also wrote documentation for every tool."  },
   {
     title: "Technical University of Liberec - IT/IS",
     date: "9/2024 - datetime.now()",
@@ -29,16 +28,14 @@ const experiences = [
     title: "ONLINE HOLDING s.r.o.",
     date: "12/2024 - datetime.now()",
     role: "IT Trainee / AI Projects Trainee",
-    description: "Current employment, where I manage company hardware and contribute to numerous AI projects."
+    description: "Current employment, where I manage company hardware and work on AI projects. I build LLM- and ML-based tools in Python and led some of the projects on my own."
   }
 ];
 ---
-<head>
-		<BaseHead title={"My path"} description={"This is my path"} />
-	</head>
 
-<Layout 
-  description='Ahoj'
+<Layout
+  headTitle="My path"
+  description="This is my path"
 >
 
   <section class="path-container">
@@ -123,6 +120,18 @@ const experiences = [
   }
 
   @media (max-width: 768px) {
+    .path-container {
+      padding: 2rem 0;
+    }
+
+    .path-header {
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+    }
+
     .path-header, .path-footer {
       text-align: left;
     }

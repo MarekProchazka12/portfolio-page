@@ -5,16 +5,18 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 
 type Props = {
-	title?: string; 
-  description: string;
+	title?: string;
+	// Browser tab title for pages that render their own heading instead of `title`
+	headTitle?: string;
+	description: string;
 };
 
-const { title, description } = Astro.props;
+const { title, headTitle, description } = Astro.props;
 ---
 
 <html lang="en">
 	<head>
-		<BaseHead title?={title} description={description} />
+		<BaseHead title={headTitle ?? title} description={description} />
 		<style>
 			main {
 				width: calc(100% - 2em);

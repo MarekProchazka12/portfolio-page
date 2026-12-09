@@ -163,8 +163,18 @@ const fileName = title
   @media (max-width: 768px) {
     .timeline-item {
       width: 100%;
-      padding-left: 45px;
+      padding-left: 32px;
       padding-right: 0;
+      margin-bottom: 2rem;
+    }
+    .card-body {
+      padding: 16px;
+    }
+    .file-name {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
     .timeline-item.left, 
     .timeline-item.right {
